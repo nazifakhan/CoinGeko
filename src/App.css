@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@plugin "daisyui";
+body {
+  background-image: linear-gradient(rgb(37, 37, 139), rgb(158, 89, 121));
+}
